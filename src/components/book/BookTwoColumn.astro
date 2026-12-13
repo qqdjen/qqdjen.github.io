@@ -1,5 +1,6 @@
 ---
 const { toc } = Astro.locals.starlightRoute;
+const isGoldBook = Astro.locals.starlightRoute.entry.id.startsWith('investing/gold-book');
 ---
 
 <div class="book-two-column">
@@ -8,7 +9,7 @@ const { toc } = Astro.locals.starlightRoute;
       <slot name="right-sidebar" />
     </aside>
   )}
-  <div class="book-sheet">
+  <div class="book-sheet" lang={isGoldBook ? 'zh-CN' : undefined}>
     <slot />
   </div>
 </div>

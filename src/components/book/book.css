@@ -330,6 +330,12 @@
     color: inherit;
   }
 
+  .book-sidebar-card .sidebar-content details details summary {
+    text-transform: none;
+    letter-spacing: normal;
+    line-height: 1.6;
+  }
+
   .book-sidebar-card .sidebar-content ul ul {
     margin-top: 0.35rem;
     display: grid;
@@ -390,6 +396,36 @@
 
   .book-sheet main {
     padding: 0;
+  }
+
+  .book-sheet[lang='zh-CN'] {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    line-height: 1.85;
+  }
+
+  .book-sheet[lang='zh-CN'] :is(h1#_top, h2, h3, h4) {
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+
+  .book-sheet[lang='zh-CN'] .sl-markdown-content table {
+    display: block;
+    overflow-x: auto;
+    font-size: 0.92rem;
+    line-height: 1.65;
+  }
+
+  .book-sheet[lang='zh-CN'] :is(td, th) {
+    min-width: 6em;
+    vertical-align: top;
+  }
+
+  .book-sheet[lang='zh-CN'] blockquote {
+    border-inline-start: 4px solid var(--accent);
+    padding: 0.8rem 1rem;
+    background: var(--bg);
+    color: var(--ink);
   }
 
   .book-sheet .content-panel {

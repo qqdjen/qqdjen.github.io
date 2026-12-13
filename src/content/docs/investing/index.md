@@ -1,10 +1,16 @@
 ---
 title: Investing
-description: Notes and chapters on investing.
+description: 投资研究专题与阅读书单。
 sidebar:
   order: 0
 ---
 
-## Introduction
+## [The Gold Book](./gold-book/)
 
-A book on investing, in progress. Start with the [Reading List](/investing/reading-list/) for the core shelf and EPUB editions.
+《黄金分析方法论》共七卷、十七章。从黄金的货币史和市场结构出发，逐步讨论投资工具、定价模型、组合配置与风险管理。
+
+[浏览全书目录](./gold-book/) · [从第一章开始](./gold-book/01-origins/)
+
+## [Reading List](./reading-list/)
+
+投资、思维模型与量化研究书单，附中英文电子书。

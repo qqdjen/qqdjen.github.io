@@ -36,7 +36,68 @@ export default defineConfig({
         ThemeProvider: './src/components/layout/SiteRuntime.astro',
       },
       customCss: ['./src/components/book/book.css'],
-      sidebar: [{ label: 'Chapters', items: [{ autogenerate: { directory: 'investing' } }] }],
+      sidebar: [
+        {
+          label: 'Chapters',
+          items: [
+            'investing',
+            'investing/reading-list',
+            {
+              label: 'The Gold Book',
+              items: [
+                'investing/gold-book',
+                {
+                  label: 'Ⅰ 黄金的本质与历史',
+                  collapsed: true,
+                  items: ['investing/gold-book/01-origins', 'investing/gold-book/02-history'],
+                },
+                {
+                  label: 'Ⅱ 宏观经济与货币体系',
+                  collapsed: true,
+                  items: [
+                    'investing/gold-book/03-reserves',
+                    'investing/gold-book/04-liquidity',
+                    'investing/gold-book/05-cycles',
+                  ],
+                },
+                {
+                  label: 'Ⅲ 市场结构与定价机制',
+                  collapsed: true,
+                  items: [
+                    'investing/gold-book/06-markets',
+                    'investing/gold-book/07-intermediaries',
+                    'investing/gold-book/08-pricing',
+                  ],
+                },
+                {
+                  label: 'Ⅳ 投资工具与资产配置',
+                  collapsed: true,
+                  items: ['investing/gold-book/09-instruments', 'investing/gold-book/10-portfolio'],
+                },
+                {
+                  label: 'Ⅴ 定价模型与量化研究',
+                  collapsed: true,
+                  items: [
+                    'investing/gold-book/11-models',
+                    'investing/gold-book/12-factors',
+                    'investing/gold-book/13-strategies',
+                  ],
+                },
+                {
+                  label: 'Ⅵ 风险管理',
+                  collapsed: true,
+                  items: ['investing/gold-book/14-sizing', 'investing/gold-book/15-risk'],
+                },
+                {
+                  label: 'Ⅶ 专题与附录',
+                  collapsed: true,
+                  items: ['investing/gold-book/16-regions', 'investing/gold-book/17-reference'],
+                },
+              ],
+            },
+          ],
+        },
+      ],
     }),
   ],
 
